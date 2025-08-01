@@ -8,7 +8,7 @@ export const Navigation = (props) => {
           className="collapse navbar-collapse"
           id="bs-example-navbar-collapse-1"
         >
-          <ul className="nav navbar-nav" style={{ marginLeft: 150 }}>
+          <ul className="nav navbar-nav" style={{ marginLeft: 50 }}>
             <li>
               <a href="/#features" className="page-scroll">
                 Features
@@ -42,6 +42,11 @@ export const Navigation = (props) => {
             <li>
               <a href="/gallery" className="page-scroll">
                 Gallery
+              </a>
+            </li>
+            <li>
+              <a href="/research" className="page-scroll">
+                Research
               </a>
             </li>
             <li>
