@@ -94,7 +94,7 @@ export const Research = () => {
       id: 8,
       title:
         "Prediction of Pakistani Honey Authenticity Through Machine Learning",
-      authors: "N. Fatima et al.",
+      authors: "N. Fatima, G. Mujtaba, A. Akhanzada, k. Ali, Z. Hussain Shaikh, and B. Rabia",
       journal: "IEEE Access",
       volume: "vol. 10",
       pages: "pp. 87508–87521",
