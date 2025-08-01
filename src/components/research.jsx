@@ -6,19 +6,6 @@ export const Research = () => {
     {
       id: 1,
       title:
-        "Aerial Image Classification in Post Flood Scenarios Using Robust Deep Learning and Explainable Artificial Intelligence",
-      authors:
-        "A. Manaf, N. Mughal, K. R. Talpur, B. A. Talpur, G. Mujtaba, and S. R. Talpur",
-      journal: "IEEE Access",
-      volume: "vol. 13",
-      pages: "pp. 35973–35984",
-      year: "2025",
-      doi: "https://doi.org/10.1109/access.2025.3543078",
-      category: "Deep Learning",
-    },
-    {
-      id: 2,
-      title:
         "Fake Reviews Detection on E-Commerce Websites Using Novel User Behavioral Features: An Experimental Study",
       authors:
         "N. Mughal, G. Mujtaba, M. H. Mughal, A. Manaf, and Zainab Kamangar",
@@ -29,6 +16,19 @@ export const Research = () => {
       year: "2025",
       doi: "https://doi.org/10.1145/3748493",
       category: "Data Mining",
+    },
+    {
+      id: 2,
+      title:
+        "Aerial Image Classification in Post Flood Scenarios Using Robust Deep Learning and Explainable Artificial Intelligence",
+      authors:
+        "A. Manaf, N. Mughal, K. R. Talpur, B. A. Talpur, G. Mujtaba, and S. R. Talpur",
+      journal: "IEEE Access",
+      volume: "vol. 13",
+      pages: "pp. 35973–35984",
+      year: "2025",
+      doi: "https://doi.org/10.1109/access.2025.3543078",
+      category: "Deep Learning",
     },
     {
       id: 3,
@@ -94,7 +94,8 @@ export const Research = () => {
       id: 8,
       title:
         "Prediction of Pakistani Honey Authenticity Through Machine Learning",
-      authors: "N. Fatima, G. Mujtaba, A. Akhanzada, k. Ali, Z. Hussain Shaikh, and B. Rabia",
+      authors:
+        "N. Fatima, G. Mujtaba, A. Akhanzada, k. Ali, Z. Hussain Shaikh, and B. Rabia",
       journal: "IEEE Access",
       volume: "vol. 10",
       pages: "pp. 87508–87521",
