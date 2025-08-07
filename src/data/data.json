@@ -141,15 +141,21 @@
       "job": "AI & Robotics Head"
     },
     {
-      "img": "img/team/Bilal.jpg",
-      "name": "Bilal Ahmed Arain",
-      "job": "Robotics Engineer"
-    },
-    {
       "img": "img/team/Nimra.jpeg",
       "name": "Nimra Mughal",
       "job": "Senior Researcher"
     },
+        {
+      "img": "img/team/Munaf.jpg",
+      "name": "Abdul Manaf",
+      "job": "AI Engineer"
+    },
+    {
+      "img": "img/team/Bilal.jpg",
+      "name": "Bilal Ahmed Arain",
+      "job": "Robotics Engineer"
+    },
+
     {
       "img": "img/team/rasheed.jpg",
       "name": "Abdul Rasheed",
@@ -159,11 +165,6 @@
       "img": "img/team//Sanaullah.png",
       "name": "Sanaullah Khaskheli",
       "job": "ML Engineer"
-    },
-    {
-      "img": "img/team/Munaf.jpg",
-      "name": "Abdul Manaf",
-      "job": "AI Engineer"
     }
   ],
   "Contact": {
