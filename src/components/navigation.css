@@ -1,0 +1,100 @@
+.modern-navbar {
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.04);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.modern-navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  height: 68px;
+}
+
+.modern-navbar-logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #1976d2;
+  letter-spacing: 2px;
+}
+
+.modern-navbar-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.modern-navbar-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.modern-navbar-links li a {
+  color: #222;
+  text-decoration: none;
+  font-size: 1.08rem;
+  font-weight: 500;
+  padding: 8px 0;
+  transition: color 0.2s;
+}
+
+.modern-navbar-links li a:hover {
+  color: #1976d2;
+}
+
+@media (max-width: 900px) {
+  .modern-navbar-container {
+    padding: 0 12px;
+  }
+  .modern-navbar-links {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 700px) {
+  .modern-navbar-toggle {
+    display: block;
+  }
+  .modern-navbar-links {
+    position: absolute;
+    top: 68px;
+    left: 0;
+    width: 100vw;
+    background: #fff;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    box-shadow: 0 4px 16px rgba(44, 62, 80, 0.08);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s;
+    z-index: 1001;
+  }
+  .modern-navbar-links.open {
+    max-height: 500px;
+    padding-bottom: 12px;
+  }
+  .modern-navbar-links li {
+    width: 100%;
+    padding: 0 18px;
+  }
+  .modern-navbar-links li a {
+    display: block;
+    width: 100%;
+    padding: 14px 0;
+    border-bottom: 1px solid #f0f0f0;
+  }
+}

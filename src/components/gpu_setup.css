@@ -1,0 +1,97 @@
+/* Download button for compatible files */
+.gpu-files-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #1976d2;
+  color: #fff !important;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+  transition: background 0.18s, box-shadow 0.18s;
+}
+.gpu-files-btn:hover {
+  background: #1251a3;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(44, 62, 80, 0.13);
+}
+/* Simple styling for the GPU Setup guide page */
+
+.gpu-setup-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 32px;
+  background: linear-gradient(120deg, #f8fafc 0%, #e3f0ff 100%);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(44, 62, 80, 0.1);
+  font-family: "Segoe UI", "Arial", sans-serif;
+  font-size: 1.18rem;
+}
+
+.gpu-setup-container h2 {
+  margin-bottom: 28px;
+  color: #1a237e;
+  font-size: 2.4rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.gpu-section {
+  margin-bottom: 32px;
+}
+.section-icon {
+  color: #1976d2;
+  margin-right: 8px;
+}
+
+.gpu-steps-list {
+  padding-left: 24px;
+}
+
+.gpu-steps-list li {
+  margin-bottom: 26px;
+  line-height: 2;
+  font-size: 1.22rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 8px rgba(44, 62, 80, 0.08);
+  padding: 20px 22px 20px 54px;
+  position: relative;
+  transition: box-shadow 0.2s;
+}
+.gpu-steps-list li:hover {
+  box-shadow: 0 4px 16px rgba(44, 62, 80, 0.13);
+}
+
+.step-icon {
+  position: absolute;
+  left: 16px;
+  top: 18px;
+  font-size: 1.3em;
+  color: #1976d2;
+  opacity: 0.85;
+}
+
+.gpu-setup-container code {
+  background: #e3f0ff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 97%;
+  color: #1a237e;
+}
+
+.gpu-setup-container a {
+  color: #1976d2;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.gpu-steps-list b {
+  color: #263238;
+}

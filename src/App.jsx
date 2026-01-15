@@ -11,7 +11,9 @@ import { Contact } from "./components/contact";
 import { Events } from "./components/events";
 import { Robots } from "./components/robots";
 import { DetailedGallery } from "./components/detailed_gallery";
+
 import { Research } from "./components/research";
+import GPUSetup from "./components/gpu_setup";
 
 import JsonData from "./data/data.json";
 import SmoothScroll from "smooth-scroll";
@@ -63,6 +65,7 @@ const App = () => {
           />
           <Route path="/research" element={<Research />} />
           <Route path="/stem" element={<StemPage />} />
+          <Route path="/gpu-setup" element={<GPUSetup />} />
         </Routes>
         <Contact data={landingPageData.Contact} />
       </div>
