@@ -34,7 +34,7 @@ export const Robots = (props) => {
                   <a
                     href={robot.url}
                     className="btn btn-success"
-                    target="_blank"
+                    target="_blank" rel="noopener noreferrer"
                   >
                     More Details
                   </a>

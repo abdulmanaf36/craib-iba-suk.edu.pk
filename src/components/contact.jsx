@@ -146,7 +146,7 @@ export const Contact = (props) => {
         <div className="container text-center">
           <p>
             &copy; 2024 Design by{" "}
-            <a href="https://abdulmanaf12.github.io/" target="_blank">
+            <a href="https://abdulmanaf12.github.io/" target="_blank" rel="noopener noreferrer">
               Abdul Manaf
             </a>
           </p>
