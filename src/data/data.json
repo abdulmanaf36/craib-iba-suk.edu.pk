@@ -197,6 +197,57 @@
       "text": "It provides expert guidance and assistance, suggesting a supportive environment where researchers and developers can receive mentorship and support to navigate complex challenges and maximize their impact."
     }
   ],
+  "Projects": [
+    {
+      "id": "post-flood-disaster-management",
+      "title": "A Novel Deep Learning and Computer Vision based Intelligent Application for Post-Flood Disaster Management",
+      "status": "Completed",
+      "period": "2023-24",
+      "img": "/img/projects/post-flood.jpg",
+      "imgAlt": "A flooded neighbourhood: drone photo on the left, model segmentation map on the right",
+      "text": "After a flood, aerial photos can show which places are under water. This project studied how deep learning can read drone photos to detect flooded areas, map damaged buildings and roads, and explain each prediction. The interactive site lets you compare photos with model maps, test yourself against the classifier and explore the results.",
+      "results": [
+        "MobileNet reached 98% accuracy and 87% recall for flooded images on 845 test images.",
+        "Adding web images to the training data raised MobileNet's accuracy on unseen web images from 39% (trained on FloodNet alone) to 87%.",
+        "Mask2Former reached a mean IoU of 0.775 over 9 classes on the FloodNet test set.",
+        "The classification study was published in IEEE Access, volume 13, 2025."
+      ],
+      "funding": "Sindh Higher Education Commission (SHEC), through the Sindh Research Support Program (SRSP)",
+      "models": "MobileNet, Xception, InceptionV3, VGG-16 and ResNet-50 for classification; Mask2Former for segmentation; LIME for explanations",
+      "team": [
+        {
+          "name": "Prof. Dr. Ghulam Mujtaba Shaikh",
+          "role": "Principal Investigator"
+        },
+        {
+          "name": "Abdul Manaf",
+          "role": "Research Associate, Computer Vision Engineer"
+        },
+        {
+          "name": "Nimra Mughal",
+          "role": "Project member"
+        }
+      ],
+      "links": [
+        {
+          "label": "Explore the project",
+          "url": "https://floodlens-dun.vercel.app/"
+        },
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1109/ACCESS.2025.3543078"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/abdulmanaf36/Post-Flood-Disaster-Management"
+        },
+        {
+          "label": "Official record",
+          "url": "https://www.iba-suk.edu.pk/SuccessStoryORIC/RPC"
+        }
+      ]
+    }
+  ],
   "Robots": [
     {
       "name": "Pepper",

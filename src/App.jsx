@@ -12,6 +12,7 @@ import { Events } from "./components/events";
 import { Robots } from "./components/robots";
 import { DetailedGallery } from "./components/detailed_gallery";
 
+import { Projects } from "./components/projects";
 import { Research } from "./components/research";
 import GPUSetup from "./components/gpu_setup";
 
@@ -62,6 +63,10 @@ const App = () => {
           <Route
             path="/gallery"
             element={<DetailedGallery data={landingPageData.DetailedGallery} />}
+          />
+          <Route
+            path="/projects"
+            element={<Projects data={landingPageData.Projects} />}
           />
           <Route path="/research" element={<Research />} />
           <Route path="/stem" element={<StemPage />} />

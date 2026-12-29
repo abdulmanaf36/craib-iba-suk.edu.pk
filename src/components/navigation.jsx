@@ -34,6 +34,9 @@ export const Navigation = () => {
             <a href="/gallery">Gallery</a>
           </li>
           <li>
+            <a href="/projects">Projects</a>
+          </li>
+          <li>
             <a href="/research">Research</a>
           </li>
           <li>
